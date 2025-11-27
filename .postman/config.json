@@ -1,0 +1,14 @@
+{
+  "workspace": {
+    "id": "32e67b4e-e290-4b69-8052-dff6d0151f89"
+  },
+  "entities": {
+    "collections": [
+      "..\\postman\\collections\\Imajin - Marketplace.postman_collection.json"
+    ],
+    "environments": [],
+    "specs": [],
+    "flows": [],
+    "globals": []
+  }
+}
